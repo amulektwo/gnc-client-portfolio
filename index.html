@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get New Customers: Live Contractor Portfolio & Google Visibility Work</title>
+  <meta name="description" content="Explore live websites, trade landing pages, interactive scroll cinema demos, and Google Maps visibility systems built by GetNewCustomers.com for local home-service contractors." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23A63E1C'/%3E%3Cpath d='M9 22V10h14v12H9zm4-8v4h6v-4h-6z' fill='%23FCFBF8'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="23" height="23" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <path d="M8 19V9h12v10H8z" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <rect x="12" y="12.5" width="4" height="3" fill="currentColor" />
+        </svg>
+        <span>GetNewCustomers.com</span>
+      </a>
+
+      <nav class="topnav" aria-label="Portfolio sections">
+        <a href="#gallery">Live Work</a>
+        <a href="#trades">Trade Verticals</a>
+        <a href="#system">Growth Engine</a>
+        <a href="#offer">Packages & ROI</a>
+        <a href="#book">Book Review</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn-ghost btn-sm" id="presentToggle" aria-pressed="false">Presentation Mode</button>
+        <a href="#book" class="btn-primary btn-sm">Book Visibility Review</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================================================================
+         HERO: ARCHITECTURAL TERRACOTTA & WARM SAND PROOF STAGE
+         ================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Live websites and local visibility built for real trades.</h1>
+          <p class="hero-lead">
+            Inspect working contractor sites, custom demos, and Google Maps visibility systems before you spend a dollar. Every build below is live right now.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="btn-primary">Explore 14 Live Builds</a>
+            <a href="tel:7176143310" class="btn-secondary">Call 717-614-3310</a>
+          </div>
+          <div class="hero-facts">
+            <div class="fact-item">
+              <strong class="mono-num">14+</strong>
+              <span>Verified live URLs</span>
+            </div>
+            <div class="fact-item">
+              <strong class="mono-num">4 Trades</strong>
+              <span>Plumbing, Electrical, Lawn, Drywall</span>
+            </div>
+            <div class="fact-item">
+              <strong class="mono-num">Hummelstown, PA</strong>
+              <span>Direct owner support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <figure class="hero-photo-wrap">
+            <img src="assets/hero-craft.png" alt="Sunlit architectural travertine table with tablet mockup, terracotta cup, and blueprint drawings" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 1: INTERACTIVE LIVE WORK GALLERY (WITH LIVE PREVIEW MODAL)
+         ================================================================== -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head-split">
+          <div class="section-head">
+            <h2>Live Portfolio Gallery</h2>
+            <p>Filter by trade, launch any build inside our interactive Desktop, iPad, and Mobile preview stage, or open the full live URL in a new tab.</p>
+          </div>
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter projects by trade">
+            <button type="button" class="chip-btn active" data-filter="all">All Work (14)</button>
+            <button type="button" class="chip-btn" data-filter="plumbing">Plumbing</button>
+            <button type="button" class="chip-btn" data-filter="electrical">Electrical</button>
+            <button type="button" class="chip-btn" data-filter="landscaping">Landscaping</button>
+            <button type="button" class="chip-btn" data-filter="cinema">Scroll Cinema</button>
+            <button type="button" class="chip-btn" data-filter="agency">Healthcare & Fleet</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 2: TRADE VERTICAL SPOTLIGHT (BESPOKE CRAFT PHOTOGRAPHY)
+         ================================================================== -->
+    <section id="trades" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built Around Specific Trades</h2>
+          <p>A plumber wants water heater and sewer line calls. An electrician wants 200-amp panel upgrades. Switch trades below to see how we tailor copy, proof, and local search structure.</p>
+        </div>
+
+        <div class="trade-tabs" id="tradeTabs" role="tablist" aria-label="Select home-service trade">
+          <button type="button" class="chip-btn active" data-trade="plumbing">Plumbing</button>
+          <button type="button" class="chip-btn" data-trade="electrical">Electrical</button>
+          <button type="button" class="chip-btn" data-trade="landscaping">Landscaping & Outdoor</button>
+          <button type="button" class="chip-btn" data-trade="drywall">Drywall & Painting</button>
+        </div>
+
+        <div class="trade-showcase" id="tradeShowcase">
+          <figure class="trade-photo">
+            <img id="tradeImg" src="assets/cat-plumbing.png" alt="Plumbing craftsmanship" />
+          </figure>
+          <div class="trade-body">
+            <h3 id="tradeTitle">Plumbing Contractors</h3>
+            <p id="tradeDesc"></p>
+            <ul class="clean-list" id="tradeBullets"></ul>
+            <div class="trade-links" id="tradeLinks"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 3: THE LOCAL GROWTH ENGINE (INFOGRAPHIC + ARCHITECTURE)
+         ================================================================== -->
+    <section id="system" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>How Our Local Growth Engine Works</h2>
+          <p>A great website only matters when local homeowners actually find your phone number on Google Maps. We pair fast, high-converting trade pages with consistent Google Business Profile execution.</p>
+        </div>
+
+        <div class="engine-grid">
+          <figure class="engine-diagram" id="diagramCard">
+            <img src="assets/info-gnc-system.png" alt="The Get New Customers Local Growth Engine diagram" loading="lazy" />
+          </figure>
+
+          <div class="pillar-list">
+            <div class="pillar-row">
+              <div>
+                <h3>01. High-Converting Trade Presence</h3>
+                <p>Clean mobile-first pages built for homeowners searching on their phone, with direct tap-to-call buttons and verified quote routing.</p>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <div>
+                <h3>02. Top-3 Google Maps Visibility</h3>
+                <p>Profile categories, SEO service descriptions, weekly Google Posts, geo-tagged job photos, review replies, and consistent local directory citations.</p>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <div>
+                <h3>03. Direct Owner Inquiries</h3>
+                <p>Homeowners call your shop directly instead of making you race five other contractors on shared lead marketplaces.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 4: GOOGLE VISIBILITY PACKAGES & LIVE ROI BREAK-EVEN
+         ================================================================== -->
+    <section id="offer" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Straightforward Packages & Break-Even Math</h2>
+          <p>No website rebuild required to start improving your Google Maps visibility. Month-to-month structure with honest 3 to 6 month organic ramp expectations.</p>
+        </div>
+
+        <div class="offer-split">
+          <div class="tier-stack">
+            <div class="tier-row">
+              <div class="tier-head">
+                <strong>Starter</strong>
+                <span class="mono-price">From $500/mo</span>
+              </div>
+              <p>Core Google Business Profile optimization, categories, SEO service descriptions, NAP consistency, review replies, Google Posts, and geo-tagged job photos.</p>
+            </div>
+
+            <div class="tier-row tier-featured">
+              <div class="tier-head">
+                <strong>Pro (Most Popular)</strong>
+                <span class="mono-price">$700 to $900/mo</span>
+              </div>
+              <p>Everything in Starter plus citation building, website SEO and management, AI/GEO optimization, review strategy, and monthly rank reporting.</p>
+            </div>
+
+            <div class="tier-row">
+              <div class="tier-head">
+                <strong>Elite</strong>
+                <span class="mono-price">$1,200 to $1,500/mo</span>
+              </div>
+              <p>Built for competitive metros and high-ticket trades (up to $2,000/mo). Adds city landing pages and conditional top-3 visibility terms.</p>
+            </div>
+
+            <div class="tier-row tier-subtle">
+              <div class="tier-head">
+                <strong>Optional Urgent Call Volume (LSA)</strong>
+                <span class="mono-price">$1,000+ ad spend & 30%</span>
+              </div>
+              <p>Google Local Services Ads for immediate inbound calls while organic Map Pack rankings build.</p>
+            </div>
+          </div>
+
+          <div class="roi-panel">
+            <h3>Contractor Break-Even Calculator</h3>
+            <p class="muted-sub">Use your own average job profit to see how many extra completed jobs cover a monthly plan. Break-even math only, never a guarantee.</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="roiTier">Monthly Plan</label>
+                <select id="roiTier">
+                  <option value="500">Starter ($500/mo)</option>
+                  <option value="750" selected>Pro ($750/mo)</option>
+                  <option value="1200">Elite ($1,200/mo)</option>
+                  <option value="1500">Elite Metro ($1,500/mo)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="roiProfit">Profit Per Completed Job ($)</label>
+                <input id="roiProfit" type="number" min="100" step="50" value="600" />
+              </div>
+            </div>
+
+            <div class="roi-result">
+              <span class="roi-big" id="roiJobs">1.3 jobs / month</span>
+              <p id="roiExplain">At $600 profit per job, fewer than 2 extra completed jobs per month cover the $750 Pro plan.</p>
+            </div>
+
+            <div class="preset-chips">
+              <button type="button" class="chip-btn" data-profit="550">Water Heater ($550)</button>
+              <button type="button" class="chip-btn" data-profit="1200">200A Panel ($1,200)</button>
+              <button type="button" class="chip-btn" data-profit="1800">Patio Build ($1,800)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 5: DIRECT BOOKING CTA
+         ================================================================== -->
+    <section id="book" class="section">
+      <div class="container">
+        <div class="cta-stage">
+          <div class="cta-copy">
+            <h2>Book a Google Visibility Review</h2>
+            <p>We will run a live local visibility check for your service area, show you exactly who is taking the top-3 Map calls right now, and map out the simplest path to fix it.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="tel:7176143310" class="btn-primary">Call or Text 717-614-3310</a>
+            <a href="mailto:jason@ugcjay.com?subject=Google%20Visibility%20Review%20Request" class="btn-secondary">Email jason@ugcjay.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>GetNewCustomers.com (Hummelstown, PA)</span>
+      <div class="footer-right">
+        <a href="tel:7176143310">717-614-3310</a>
+        <a href="mailto:jason@ugcjay.com">jason@ugcjay.com</a>
+        <button type="button" class="operator-link" id="operatorToggle">Operator Desk</button>
+      </div>
+    </div>
+
+    <!-- Private Operator Drawer (Hidden during client presentations) -->
+    <div class="container operator-drawer" id="operatorDrawer" hidden>
+      <div class="operator-inner">
+        <strong>Internal Operator Tools (Jason & Team Only)</strong>
+        <div class="operator-links">
+          <a href="https://amulektwo.github.io/gnc-operation-first-20/" target="_blank" rel="noopener noreferrer">Operation First 20 Blueprint</a>
+          <a href="https://amulektwo.github.io/gnc-call-academy/" target="_blank" rel="noopener noreferrer">Cold-Call Close Academy</a>
+          <a href="https://limitless-lime-goshawk-85.hostingersite.com/sites/gnc-outreach-playbook/" target="_blank" rel="noopener noreferrer">GNC Outreach Playbook</a>
+          <a href="https://limitless-lime-goshawk-85.hostingersite.com/" target="_blank" rel="noopener noreferrer">22-Site Hostinger Fleet Hub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Live Site Preview Modal -->
+  <div class="preview-modal" id="previewModal" hidden role="dialog" aria-modal="true" aria-label="Live project preview">
+    <div class="preview-shell">
+      <div class="preview-bar">
+        <div class="preview-meta">
+          <strong id="previewTitle">Project Preview</strong>
+          <span id="previewCategory">Category</span>
+        </div>
+        <div class="viewport-switches" id="viewportSwitches">
+          <button type="button" class="chip-btn active" data-vp="desktop">Desktop</button>
+          <button type="button" class="chip-btn" data-vp="tablet">iPad</button>
+          <button type="button" class="chip-btn" data-vp="mobile">Mobile</button>
+        </div>
+        <div class="preview-actions">
+          <a id="previewOpenFull" href="https://limitless-lime-goshawk-85.hostingersite.com/" target="_blank" rel="noopener noreferrer" class="btn-primary btn-sm">Open Full Site</a>
+          <button type="button" class="btn-secondary btn-sm" id="previewClose">Close</button>
+        </div>
+      </div>
+      <div class="preview-body">
+        <div class="iframe-stage" id="iframeStage">
+          <iframe id="previewFrame" title="Live contractor website preview" src="about:blank"></iframe>
+        </div>
+      </div>
+      <div class="preview-foot">
+        <p id="previewSummary"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
