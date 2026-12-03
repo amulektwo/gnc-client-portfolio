@@ -407,8 +407,12 @@
 
   filterBar.querySelectorAll(".chip-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      filterBar.querySelectorAll(".chip-btn").forEach((b) => b.classList.remove("active"));
+      filterBar.querySelectorAll(".chip-btn").forEach((b) => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
       btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
       activeFilter = btn.dataset.filter;
       renderProjects();
     });
@@ -506,7 +510,9 @@
       .map((l) => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-sm">${l.label}</a>`)
       .join("");
     document.querySelectorAll("#tradeTabs .chip-btn").forEach((b) => {
-      b.classList.toggle("active", b.dataset.trade === key);
+      const isSelected = b.dataset.trade === key;
+      b.classList.toggle("active", isSelected);
+      b.setAttribute("aria-selected", String(isSelected));
     });
   }
 

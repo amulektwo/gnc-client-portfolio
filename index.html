@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3.0" />
+  <link rel="stylesheet" href="styles.css?v=3.1" />
 </head>
 <body>
   <header class="topbar">
@@ -88,14 +88,14 @@
           </div>
           <div class="gallery-controls">
             <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter projects by category">
-              <button type="button" class="chip-btn active" data-filter="all">All Work (29)</button>
-              <button type="button" class="chip-btn" data-filter="plumbing-elec">Plumbing & Electrical (5)</button>
-              <button type="button" class="chip-btn" data-filter="outdoor">Landscaping & Lawn (7)</button>
-              <button type="button" class="chip-btn" data-filter="drywall">Drywall & Painting (4)</button>
-              <button type="button" class="chip-btn" data-filter="kennels">Kennels & Breeders (6)</button>
-              <button type="button" class="chip-btn" data-filter="dental">Dental (3)</button>
-              <button type="button" class="chip-btn" data-filter="agency">Proposals & Flagships (4)</button>
-              <button type="button" class="chip-btn" data-filter="cinema">Scroll Cinema (7)</button>
+              <button type="button" class="chip-btn active" role="tab" aria-selected="true" data-filter="all">All Work (29)</button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-filter="plumbing-elec">Plumbing & Electrical (5)</button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-filter="outdoor">Landscaping & Lawn (7)</button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-filter="drywall">Drywall & Painting (4)</button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-filter="kennels">Kennels & Breeders (6)</button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-filter="dental">Dental (3)</button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-filter="agency">Proposals & Flagships (4)</button>
+              <button type="button" class="chip-btn" role="tab" aria-selected="false" data-filter="cinema">Scroll Cinema (7)</button>
             </div>
             <div class="search-row">
               <input id="workSearch" type="search" placeholder="Search by trade, client name, or style (e.g. plumbing, bull, drywall, scroll)..." aria-label="Search live builds" />
@@ -119,10 +119,10 @@
         </div>
 
         <div class="trade-tabs" id="tradeTabs" role="tablist" aria-label="Select home-service trade">
-          <button type="button" class="chip-btn active" data-trade="plumbing">Plumbing</button>
-          <button type="button" class="chip-btn" data-trade="electrical">Electrical</button>
-          <button type="button" class="chip-btn" data-trade="landscaping">Landscaping & Outdoor</button>
-          <button type="button" class="chip-btn" data-trade="drywall">Drywall & Painting</button>
+          <button type="button" class="chip-btn active" role="tab" aria-selected="true" data-trade="plumbing">Plumbing</button>
+          <button type="button" class="chip-btn" role="tab" aria-selected="false" data-trade="electrical">Electrical</button>
+          <button type="button" class="chip-btn" role="tab" aria-selected="false" data-trade="landscaping">Landscaping & Outdoor</button>
+          <button type="button" class="chip-btn" role="tab" aria-selected="false" data-trade="drywall">Drywall & Painting</button>
         </div>
 
         <div class="trade-showcase" id="tradeShowcase">
@@ -352,6 +352,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=3.0"></script>
+  <script src="app.js?v=3.1"></script>
 </body>
 </html>
