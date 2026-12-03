@@ -1079,6 +1079,22 @@ body.is-presenting .operator-drawer {
   }
 }
 
+@media (max-width: 380px) {
+  .topbar-inner {
+    flex-wrap: wrap;
+    padding: 10px 12px;
+  }
+
+  .brand {
+    font-size: 0.85rem;
+  }
+
+  .topbar-actions .btn-sm {
+    padding: 6px 10px;
+    font-size: 0.74rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
