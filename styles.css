@@ -921,10 +921,10 @@ button:disabled {
   font-weight: 600;
 }
 
-/* Presentation Mode hides operator drawer cleanly */
-body.is-presenting .operator-link,
-body.is-presenting .operator-drawer {
-  display: none !important;
+#musicToggle[aria-pressed="true"] {
+  background-color: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 /* ==========================================================================
@@ -1064,8 +1064,9 @@ body.is-presenting .operator-drawer {
     font-size: 0.9rem;
   }
 
-  #presentToggle {
-    display: none;
+  #musicToggle {
+    padding: 6px 10px;
+    font-size: 0.78rem;
   }
 
   .topbar-actions .btn-sm {

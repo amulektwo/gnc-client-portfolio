@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3.3" />
+  <link rel="stylesheet" href="styles.css?v=3.4" />
 </head>
 <body>
   <header class="topbar">
@@ -32,7 +32,7 @@
       </nav>
 
       <div class="topbar-actions">
-        <button type="button" class="btn-ghost btn-sm" id="presentToggle" aria-pressed="false">Presentation Mode</button>
+        <button type="button" class="btn-ghost btn-sm" id="musicToggle" aria-pressed="false">Soundtrack: Off</button>
         <a href="#book" class="btn-primary btn-sm">Request Visibility Review</a>
       </div>
     </div>
@@ -352,6 +352,11 @@
     </div>
   </div>
 
-  <script src="app.js?v=3.3"></script>
+  <!-- Continuous Background Soundtrack -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/soundtrack.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="app.js?v=3.4"></script>
 </body>
 </html>

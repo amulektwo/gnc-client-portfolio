@@ -548,20 +548,60 @@
   updateRoi();
 
   // =========================================================================
-  // 4. PRESENTATION MODE & PRIVATE OPERATOR DRAWER
+  // 4. CONTINUOUS BACKGROUND SOUNDTRACK & OPERATOR DESK DRAWER
   // =========================================================================
-  const presentToggle = document.getElementById("presentToggle");
+  const bgMusic = document.getElementById("bgMusic");
+  const musicToggle = document.getElementById("musicToggle");
   const operatorToggle = document.getElementById("operatorToggle");
   const operatorDrawer = document.getElementById("operatorDrawer");
 
-  presentToggle.addEventListener("click", () => {
-    const active = document.body.classList.toggle("is-presenting");
-    presentToggle.setAttribute("aria-pressed", String(active));
-    presentToggle.textContent = active ? "Exit Presentation Mode" : "Presentation Mode";
-    if (active) operatorDrawer.hidden = true;
+  let userMuted = false;
+
+  function syncMusicUI(playing) {
+    musicToggle.setAttribute("aria-pressed", String(playing));
+    musicToggle.textContent = playing ? "Soundtrack: On" : "Soundtrack: Off";
+  }
+
+  function tryStartMusic() {
+    if (!bgMusic || userMuted || !bgMusic.paused) return;
+    bgMusic.volume = 0.28;
+    const promise = bgMusic.play();
+    if (promise && typeof promise.then === "function") {
+      promise
+        .then(() => syncMusicUI(true))
+        .catch(() => syncMusicUI(false));
+    }
+  }
+
+  musicToggle.addEventListener("click", () => {
+    if (!bgMusic) return;
+    if (bgMusic.paused) {
+      userMuted = false;
+      bgMusic.volume = 0.28;
+      bgMusic.play().then(() => syncMusicUI(true)).catch(() => {});
+    } else {
+      userMuted = true;
+      bgMusic.pause();
+      syncMusicUI(false);
+    }
   });
 
+  // Start soundtrack automatically on first page interaction (iPad Safari safe)
+  const unlockOnce = () => {
+    tryStartMusic();
+    window.removeEventListener("pointerdown", unlockOnce);
+    window.removeEventListener("keydown", unlockOnce);
+  };
+  window.addEventListener("pointerdown", unlockOnce, { passive: true });
+  window.addEventListener("keydown", unlockOnce, { passive: true });
+  tryStartMusic();
+
   operatorToggle.addEventListener("click", () => {
-    operatorDrawer.hidden = !operatorDrawer.hidden;
+    const willOpen = operatorDrawer.hidden;
+    operatorDrawer.hidden = !willOpen;
+    operatorToggle.setAttribute("aria-expanded", String(willOpen));
+    if (willOpen) {
+      operatorDrawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
   });
 })();
