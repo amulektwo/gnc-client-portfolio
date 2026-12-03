@@ -8,14 +8,14 @@
   // 1. ALL 29 VERIFIED LIVE PORTFOLIO PROJECTS (WITH REAL THUMBNAILS)
   // =========================================================================
   const projects = [
-    // --- NEWEST TRADE VERTICALS & CUSTOM CONTRACTOR DEMOS (NOV 26-28) ---
+    // --- NEWEST TRADE VERTICALS & CUSTOM CONTRACTOR DEMOS (NOV 26-28, ALL UNIQUE VISUALS) ---
     {
       num: "01",
       title: "Mike Leonard Plumbing Demo",
       category: "plumbing-elec",
       isCinema: false,
       badge: "Plumbing Custom Demo",
-      thumb: "assets/cat-plumbing.png",
+      thumb: "assets/card-mike-leonard.png",
       url: `${FLEET}/sites/mike-leonard-plumbing-demo/`,
       summary: "Custom local plumbing showcase built for rapid mobile call conversion, emergency service clarity, and high-ticket water heater and drain jobs."
     },
@@ -25,7 +25,7 @@
       category: "plumbing-elec",
       isCinema: false,
       badge: "Plumbing Funnel",
-      thumb: "assets/cat-plumbing.png",
+      thumb: "assets/card-plumbing-v2.png",
       url: `${FLEET}/sites/plumbing-staging/`,
       summary: "Conversion-engineered plumbing vertical page wired to GoHighLevel intake, automated owner notifications, and verified 0px mobile overflow."
     },
@@ -35,7 +35,7 @@
       category: "plumbing-elec",
       isCinema: false,
       badge: "Plumbing Live",
-      thumb: "assets/cat-plumbing.png",
+      thumb: "assets/card-plumbing-prod.png",
       url: `${FLEET}/sites/plumbing-landing/`,
       summary: "Fast-loading plumbing acquisition page with verified first-party form routing straight to the owner's inbox."
     },
@@ -45,7 +45,7 @@
       category: "plumbing-elec",
       isCinema: false,
       badge: "Electrical Custom Demo",
-      thumb: "assets/cat-electrical.png",
+      thumb: "assets/card-bitner-electric.png",
       url: `${FLEET}/sites/bitner-electric-demo/`,
       summary: "Tailored residential and commercial electrical contractor demo built around panel upgrades, EV chargers, and direct dispatch calls."
     },
@@ -55,7 +55,7 @@
       category: "plumbing-elec",
       isCinema: false,
       badge: "Electrical GHL Live",
-      thumb: "assets/cat-electrical.png",
+      thumb: "assets/card-electric-landing.png",
       url: `${FLEET}/sites/electrician-landing/`,
       summary: "Production electrical contractor acquisition page with verified GoHighLevel CRM form, workflow tagging, and duplicate suppression."
     },
@@ -65,7 +65,7 @@
       category: "outdoor",
       isCinema: false,
       badge: "Landscaping Concept",
-      thumb: "assets/cat-landscaping.png",
+      thumb: "assets/card-jpb-landscape.png",
       url: `${FLEET}/sites/landscaping-jpb-concept/`,
       summary: "Independent redesign concept for a local landscaping crew featuring hardscape galleries, seasonal service clarity, and direct quote capture."
     },
@@ -75,7 +75,7 @@
       category: "outdoor",
       isCinema: false,
       badge: "Landscaping Live",
-      thumb: "assets/cat-landscaping.png",
+      thumb: "assets/card-landscape-landing.png",
       url: `${FLEET}/sites/landscaping/`,
       summary: "Dedicated outdoor trades acquisition page audited for mobile speed, crisp service framing, and zero-friction homeowner calls."
     },

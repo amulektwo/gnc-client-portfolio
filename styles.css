@@ -735,6 +735,44 @@ button:disabled {
   gap: 8px;
 }
 
+.roi-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.roi-visual-card {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.roi-visual-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.roi-visual-card figcaption {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.roi-visual-card figcaption strong {
+  font-size: 0.94rem;
+}
+
+.roi-visual-card figcaption span {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
 /* ==========================================================================
    CTA & FOOTER
    ========================================================================== */
@@ -742,22 +780,24 @@ button:disabled {
   background-color: var(--bg-surface);
   border: 1px solid var(--hairline);
   border-radius: var(--radius-lg);
-  padding: 36px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 24px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: stretch;
 }
 
 .cta-copy {
-  max-width: 56ch;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
 }
 
 .cta-copy h2 {
   font-family: var(--font-display);
-  margin: 0 0 8px;
-  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  margin: 0;
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
 }
 
 .cta-copy p {
@@ -765,10 +805,28 @@ button:disabled {
   color: var(--ink-muted);
 }
 
+.cta-points {
+  color: var(--ink-primary);
+}
+
 .cta-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+  padding-top: 4px;
+}
+
+.cta-media {
+  margin: 0;
+  min-height: 320px;
+  border-left: 1px solid var(--hairline);
+}
+
+.cta-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .site-footer {
@@ -956,8 +1014,14 @@ body.is-presenting .operator-drawer {
   .work-grid,
   .trade-showcase,
   .engine-grid,
-  .offer-split {
+  .offer-split,
+  .cta-stage {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cta-media {
+    border-left: none;
+    border-top: 1px solid var(--hairline);
   }
 
   .topnav {
