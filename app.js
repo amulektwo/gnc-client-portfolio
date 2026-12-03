@@ -1,113 +1,315 @@
-// GetNewCustomers.com — Interactive Client Portfolio
+// GetNewCustomers.com — Interactive Client Portfolio (All 29 Verified Live Builds)
 (() => {
   "use strict";
 
+  const FLEET = "https://limitless-lime-goshawk-85.hostingersite.com";
+
   // =========================================================================
-  // 1. VERIFIED LIVE PORTFOLIO PROJECTS (ALL HTTP 200)
+  // 1. ALL 29 VERIFIED LIVE PORTFOLIO PROJECTS (WITH REAL THUMBNAILS)
   // =========================================================================
   const projects = [
+    // --- NEWEST TRADE VERTICALS & CUSTOM CONTRACTOR DEMOS (NOV 26-28) ---
     {
+      num: "01",
       title: "Mike Leonard Plumbing Demo",
-      category: "plumbing",
-      badge: "Plumbing Demo",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/mike-leonard-plumbing-demo/",
+      category: "plumbing-elec",
+      isCinema: false,
+      badge: "Plumbing Custom Demo",
+      thumb: "assets/cat-plumbing.png",
+      url: `${FLEET}/sites/mike-leonard-plumbing-demo/`,
       summary: "Custom local plumbing showcase built for rapid mobile call conversion, emergency service clarity, and high-ticket water heater and drain jobs."
     },
     {
+      num: "02",
       title: "GNC Plumbing Landing v2 (GHL Integrated)",
-      category: "plumbing",
+      category: "plumbing-elec",
+      isCinema: false,
       badge: "Plumbing Funnel",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/plumbing-staging/",
-      summary: "Conversion-engineered plumbing vertical page wired to GoHighLevel intake, automated owner notifications, and zero-overflow mobile layout."
+      thumb: "assets/cat-plumbing.png",
+      url: `${FLEET}/sites/plumbing-staging/`,
+      summary: "Conversion-engineered plumbing vertical page wired to GoHighLevel intake, automated owner notifications, and verified 0px mobile overflow."
     },
     {
+      num: "03",
       title: "GNC Plumbing Landing (Production)",
-      category: "plumbing",
+      category: "plumbing-elec",
+      isCinema: false,
       badge: "Plumbing Live",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/plumbing-landing/",
+      thumb: "assets/cat-plumbing.png",
+      url: `${FLEET}/sites/plumbing-landing/`,
       summary: "Fast-loading plumbing acquisition page with verified first-party form routing straight to the owner's inbox."
     },
     {
+      num: "04",
       title: "Bitner Electric Custom Demo",
-      category: "electrical",
-      badge: "Electrical Demo",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/bitner-electric-demo/",
+      category: "plumbing-elec",
+      isCinema: false,
+      badge: "Electrical Custom Demo",
+      thumb: "assets/cat-electrical.png",
+      url: `${FLEET}/sites/bitner-electric-demo/`,
       summary: "Tailored residential and commercial electrical contractor demo built around panel upgrades, EV chargers, and direct dispatch calls."
     },
     {
+      num: "05",
       title: "GNC Electrician Vertical Landing",
-      category: "electrical",
-      badge: "Electrical Live",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/electrician-landing/",
+      category: "plumbing-elec",
+      isCinema: false,
+      badge: "Electrical GHL Live",
+      thumb: "assets/cat-electrical.png",
+      url: `${FLEET}/sites/electrician-landing/`,
       summary: "Production electrical contractor acquisition page with verified GoHighLevel CRM form, workflow tagging, and duplicate suppression."
     },
     {
+      num: "06",
       title: "JPB Landscaping Concept Demo",
-      category: "landscaping",
-      badge: "Landscaping Demo",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/landscaping-jpb-concept/",
+      category: "outdoor",
+      isCinema: false,
+      badge: "Landscaping Concept",
+      thumb: "assets/cat-landscaping.png",
+      url: `${FLEET}/sites/landscaping-jpb-concept/`,
       summary: "Independent redesign concept for a local landscaping crew featuring hardscape galleries, seasonal service clarity, and direct quote capture."
     },
     {
+      num: "07",
       title: "GNC Landscaping Vertical Landing",
-      category: "landscaping",
+      category: "outdoor",
+      isCinema: false,
       badge: "Landscaping Live",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/landscaping/",
+      thumb: "assets/cat-landscaping.png",
+      url: `${FLEET}/sites/landscaping/`,
       summary: "Dedicated outdoor trades acquisition page audited for mobile speed, crisp service framing, and zero-friction homeowner calls."
     },
+
+    // --- ALL 22 SELF-HOSTED HOSTINGER FLEET BUILDS (REAL SCREENSHOTS) ---
     {
-      title: "Lucky's Lawn Care (Live Lead Router)",
-      category: "landscaping",
-      badge: "Lawn & Turf",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/luckys-lawn-care/",
-      summary: "Self-hosted lawn care site powered by our first-party PHP lead router with double-tap deduplication and verified email delivery."
+      num: "08",
+      title: "We Them Bullies",
+      category: "kennels",
+      isCinema: false,
+      badge: "Real Dogs Flagship",
+      thumb: `${FLEET}/assets/wethembullies-real.jpg`,
+      url: `${FLEET}/sites/wethembullies-real/`,
+      summary: "Real kennel photography, stud showcase, breeding services, and direct text-to-inquire flow built for a working Lancaster XL Bully program."
     },
     {
-      title: "Coronado Landscaping Scroll Cinema",
-      category: "cinema",
+      num: "09",
+      title: "We Them Bullies Cinema",
+      category: "kennels",
+      isCinema: false,
+      badge: "Cinema Pass",
+      thumb: `${FLEET}/assets/wethembullies-real-cinema.jpg`,
+      url: `${FLEET}/sites/wethembullies-real-cinema/`,
+      summary: "Ambient video and motion-layered edition of the real-content kennel site with looping footage and atmospheric sound controls."
+    },
+    {
+      num: "10",
+      title: "We Them Bullies Shop",
+      category: "kennels",
+      isCinema: false,
+      badge: "Commerce Build",
+      thumb: `${FLEET}/assets/wethembullies-shop.jpg`,
+      url: `${FLEET}/sites/wethembullies-shop/`,
+      summary: "Full kennel site expanded with a dedicated /shop/ merch catalog covering heavyweight hoodies, embroidered dad hats, and logo tees."
+    },
+    {
+      num: "11",
+      title: "Blackwood Kennels",
+      category: "kennels",
+      isCinema: false,
+      badge: "Kennel Flagship",
+      thumb: `${FLEET}/assets/blackwood-kennels.jpg`,
+      url: `${FLEET}/sites/blackwood-kennels/`,
+      summary: "Editorial kennel flagship built around pedigree proof, stud profiles, and high-trust buyer inquiries with live lead routing."
+    },
+    {
+      num: "12",
+      title: "Blackwood Kennels Cinema",
+      category: "kennels",
+      isCinema: false,
+      badge: "Cinema Pass",
+      thumb: `${FLEET}/assets/blackwood-cinema.jpg`,
+      url: `${FLEET}/sites/blackwood-cinema/`,
+      summary: "Full-bleed motion study for Blackwood Kennels adding looping video scenes and curated audio atmosphere."
+    },
+    {
+      num: "13",
+      title: "We Them Bullies Reveal",
+      category: "kennels",
+      isCinema: true,
       badge: "Scroll Cinema",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/coronado-landscaping-scroll/",
-      summary: "Interactive scroll-driven visual experience showing high-ticket outdoor craftsmanship across desktop, iPad, and mobile viewports."
+      thumb: `${FLEET}/sites/wethembullies-scroll/frames/f_081.webp`,
+      url: `${FLEET}/sites/wethembullies-scroll/`,
+      summary: "Interactive scroll-scrubbed reveal bringing the hero portrait out of shadow frame by frame."
     },
     {
-      title: "Level 5 Drywall Repair Cinema",
-      category: "cinema",
-      badge: "Drywall Cinema",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/level5-drywall-repair-cinema/",
-      summary: "Editorial drywall and plaster repair showcase engineered to stand out from generic contractor templates."
+      num: "14",
+      title: "Level 5 Drywall Repair",
+      category: "drywall",
+      isCinema: false,
+      badge: "Drywall Flagship",
+      thumb: `${FLEET}/assets/level5-drywall-repair.jpg`,
+      url: `${FLEET}/sites/level5-drywall-repair/`,
+      summary: "Trade-first drywall repair site focused on seamless skim-coat proof, fast estimate calls, and clean before-and-after credibility."
     },
     {
-      title: "Scroll Cinema Gallery (7 Live Scenes)",
-      category: "cinema",
-      badge: "Cinema Hub",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/scroll-cinema/",
-      summary: "Interactive gallery housing 7 self-hosted scroll cinema experiences across landscaping, drywall, dental, and specialty trades."
+      num: "15",
+      title: "Level 5 Drywall Cinema",
+      category: "drywall",
+      isCinema: false,
+      badge: "Cinema Pass",
+      thumb: `${FLEET}/assets/level5-drywall-repair-cinema.jpg`,
+      url: `${FLEET}/sites/level5-drywall-repair-cinema/`,
+      summary: "Motion-enhanced pass for Level 5 Drywall Repair pairing jobsite video clips with direct quote capture."
     },
     {
-      title: "Family First Dental Rebuild",
+      num: "16",
+      title: "Level 5 Wall Restoration",
+      category: "drywall",
+      isCinema: true,
+      badge: "Scroll Cinema",
+      thumb: `${FLEET}/sites/level5-drywall-repair-scroll/frames/f_081.webp`,
+      url: `${FLEET}/sites/level5-drywall-repair-scroll/`,
+      summary: "Scroll to repair a damaged wall and reveal a smooth level-5 finish frame by frame."
+    },
+    {
+      num: "17",
+      title: "Signature Painting & Power Washing",
+      category: "drywall",
+      isCinema: false,
+      badge: "Animated v2 Flagship",
+      thumb: `${FLEET}/assets/signature-painting-v2.jpg`,
+      url: `${FLEET}/sites/signature-painting-v2/`,
+      summary: "Video-rich Central PA painting and power-washing build featuring a living-portrait opener, looping job clips, and direct quote intake."
+    },
+    {
+      num: "18",
+      title: "Coronado Landscaping (EN / ES)",
+      category: "outdoor",
+      isCinema: false,
+      badge: "Bilingual Flagship",
+      thumb: `${FLEET}/assets/coronado-landscaping-v2.jpg`,
+      url: `${FLEET}/sites/coronado-landscaping-v2/`,
+      summary: "Bilingual English and Spanish hardscaping and landscaping build anchored by real crew photography and fast estimate requests."
+    },
+    {
+      num: "19",
+      title: "Coronado Landscaping Cinema",
+      category: "outdoor",
+      isCinema: false,
+      badge: "Cinema Pass",
+      thumb: `${FLEET}/assets/coronado-landscaping-cinema.jpg`,
+      url: `${FLEET}/sites/coronado-landscaping-cinema/`,
+      summary: "Cinematic video pass for Coronado Landscaping designed to make a hand-built outdoor crew look unmistakably top tier."
+    },
+    {
+      num: "20",
+      title: "Coronado Backyard Transformation",
+      category: "outdoor",
+      isCinema: true,
+      badge: "Scroll Cinema",
+      thumb: `${FLEET}/sites/coronado-landscaping-scroll/frames/f_081.webp`,
+      url: `${FLEET}/sites/coronado-landscaping-scroll/`,
+      summary: "Interactive scroll-driven backyard transformation from bare dirt to finished lawn and flower beds."
+    },
+    {
+      num: "21",
+      title: "Coronado Lawn Study",
+      category: "outdoor",
+      isCinema: true,
+      badge: "Scroll Cinema",
+      thumb: `${FLEET}/sites/scroll-cinema-demo/frames/f_081.webp`,
+      url: `${FLEET}/sites/scroll-cinema-demo/`,
+      summary: "Guide a smooth camera move across finished residential landscaping as you scroll."
+    },
+    {
+      num: "22",
+      title: "Lucky's Lawn Care",
+      category: "outdoor",
+      isCinema: false,
+      badge: "Phone-First Flagship",
+      thumb: `${FLEET}/assets/luckys-lawn-care.jpg`,
+      url: `${FLEET}/sites/luckys-lawn-care/`,
+      summary: "Fast, phone-first build for a working lawn crew with a hero film, first-party PHP lead router, and a call-to-estimate button always within thumb reach."
+    },
+    {
+      num: "23",
+      title: "Family First Dental",
+      category: "dental",
+      isCinema: false,
+      badge: "Practice Flagship",
+      thumb: `${FLEET}/assets/family-first-dental.jpg`,
+      url: `${FLEET}/sites/family-first-dental/`,
+      summary: "Warm, trust-first dental practice site with real team photography, calm pacing, and direct call-or-book patient actions."
+    },
+    {
+      num: "24",
+      title: "Dental Smile Scroll Study",
+      category: "dental",
+      isCinema: true,
+      badge: "Scroll Cinema",
+      thumb: `${FLEET}/assets/dental-smile-scroll.jpg`,
+      url: `${FLEET}/sites/dental-smile-scroll/`,
+      summary: "Frame-by-frame scroll-scrubbed interactive canvas study built from 81 sequenced WebP frames for high-impact dental storytelling."
+    },
+    {
+      num: "25",
+      title: "Family First Operatory Reveal",
+      category: "dental",
+      isCinema: true,
+      badge: "Scroll Cinema",
+      thumb: `${FLEET}/sites/dental-clinic-scroll/frames/f_081.webp`,
+      url: `${FLEET}/sites/dental-clinic-scroll/`,
+      summary: "Step inside a modern dental operatory as the room illuminates frame by frame on scroll."
+    },
+    {
+      num: "26",
+      title: "Get New Customers Flagship",
       category: "agency",
-      badge: "Local Practice",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/family-first-dental/",
-      summary: "Clean local service practice website highlighting same-day emergencies, family care, and straightforward appointment booking."
+      isCinema: false,
+      badge: "Canonical Flagship",
+      thumb: `${FLEET}/assets/getnewcustomers-future.jpg`,
+      url: `${FLEET}/sites/getnewcustomers-future/`,
+      summary: "The agency's own flagship site with looping Veo atmosphere, panning mobile previews, and live links wired straight into the Hostinger fleet."
     },
     {
-      title: "GetNewCustomers Future Concept",
+      num: "27",
+      title: "Get New Customers Scroll",
       category: "agency",
-      badge: "Brand Flagship",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/getnewcustomers-future/",
-      summary: "Next-generation GNC agency concept showcasing our visual craft bar and direct contractor growth positioning."
+      isCinema: true,
+      badge: "Scroll Cinema",
+      thumb: `${FLEET}/assets/gnc-scroll.jpg`,
+      url: `${FLEET}/sites/gnc-scroll/`,
+      summary: "Scroll-driven canvas sequence showcasing custom motion capabilities without heavy runtime bloat."
     },
     {
-      title: "22-Site Self-Hosted Portfolio Fleet",
+      num: "28",
+      title: "Client Offer Sheet: Keith",
       category: "agency",
-      badge: "Full Fleet",
-      url: "https://limitless-lime-goshawk-85.hostingersite.com/",
-      summary: "Master self-hosted Hostinger hub indexing 22 live contractor and local business builds with zero dead links."
+      isCinema: false,
+      badge: "Estimate Proposal",
+      thumb: `${FLEET}/assets/client-offers-keith.jpg`,
+      url: `${FLEET}/sites/client-offers-keith/`,
+      summary: "One-page interactive proposal styled like a printed trade estimate sheet so contractors can read deliverables and terms in two minutes."
+    },
+    {
+      num: "29",
+      title: "Client Offer Sheet: Trevor",
+      category: "agency",
+      isCinema: false,
+      badge: "Plan Proposal",
+      thumb: `${FLEET}/assets/client-offers-trevor.jpg`,
+      url: `${FLEET}/sites/client-offers-trevor/`,
+      summary: "Blueprint-style partnership proposal laying out scope, timeline, and direct call approval with zero agency fluff."
     }
   ];
 
   const workGrid = document.getElementById("workGrid");
   const filterBar = document.getElementById("filterBar");
+  const workSearch = document.getElementById("workSearch");
+  const workCount = document.getElementById("workCount");
+
+  let activeFilter = "all";
+  let searchQuery = "";
 
   // Preview Modal Elements
   const previewModal = document.getElementById("previewModal");
@@ -154,26 +356,51 @@
     if (e.key === "Escape" && !previewModal.hidden) closePreview();
   });
 
-  function renderProjects(filter = "all") {
-    workGrid.innerHTML = "";
-    const list = filter === "all" ? projects : projects.filter((p) => p.category === filter);
+  function renderProjects() {
+    const q = searchQuery.trim().toLowerCase();
+    const list = projects.filter((p) => {
+      const catOk =
+        activeFilter === "all" ||
+        (activeFilter === "cinema" ? p.isCinema : p.category === activeFilter);
+      if (!catOk) return false;
+      if (!q) return true;
+      const hay = `${p.title} ${p.badge} ${p.summary} ${p.category}`.toLowerCase();
+      return hay.includes(q);
+    });
 
-    list.forEach((p) => {
+    workCount.textContent = `Showing ${list.length} of ${projects.length}`;
+    workGrid.innerHTML = "";
+
+    if (list.length === 0) {
+      workGrid.innerHTML = `<p class="muted-sub">No builds match "${searchQuery}". Clear the search or pick All Work.</p>`;
+      return;
+    }
+
+    list.forEach((p, idx) => {
       const card = document.createElement("article");
       card.className = "work-card";
+      const loadMode = idx < 4 ? "eager" : "lazy";
       card.innerHTML = `
-        <div class="work-top">
-          <span class="trade-tag">${p.badge}</span>
-          <span class="live-tag">HTTP 200 LIVE</span>
+        <div class="work-thumb js-preview" title="Launch interactive preview">
+          <img src="${p.thumb}" alt="Preview of ${p.title}" loading="${loadMode}" />
+          <span class="work-num">${p.num}</span>
         </div>
-        <h3>${p.title}</h3>
-        <p>${p.summary}</p>
-        <div class="work-actions">
-          <button type="button" class="btn-primary btn-sm js-preview">Interactive Preview</button>
-          <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-sm">Open Live Site</a>
+        <div class="work-body">
+          <div class="work-top">
+            <span class="trade-tag">${p.badge}</span>
+            <span class="live-tag">LIVE</span>
+          </div>
+          <h3>${p.title}</h3>
+          <p>${p.summary}</p>
+          <div class="work-actions">
+            <button type="button" class="btn-primary btn-sm js-preview">Interactive Preview</button>
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-sm">Open Live Site</a>
+          </div>
         </div>
       `;
-      card.querySelector(".js-preview").addEventListener("click", () => openPreview(p));
+      card.querySelectorAll(".js-preview").forEach((el) => {
+        el.addEventListener("click", () => openPreview(p));
+      });
       workGrid.appendChild(card);
     });
   }
@@ -182,11 +409,17 @@
     btn.addEventListener("click", () => {
       filterBar.querySelectorAll(".chip-btn").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
-      renderProjects(btn.dataset.filter);
+      activeFilter = btn.dataset.filter;
+      renderProjects();
     });
   });
 
-  renderProjects("all");
+  workSearch.addEventListener("input", () => {
+    searchQuery = workSearch.value;
+    renderProjects();
+  });
+
+  renderProjects();
 
   // =========================================================================
   // 2. TRADE VERTICAL SPOTLIGHT
@@ -203,8 +436,8 @@
         "Live custom demos and GHL-integrated intake pages ready to inspect right now."
       ],
       links: [
-        { label: "Mike Leonard Demo", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/mike-leonard-plumbing-demo/" },
-        { label: "Plumbing Landing v2", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/plumbing-staging/" }
+        { label: "Mike Leonard Demo", url: `${FLEET}/sites/mike-leonard-plumbing-demo/` },
+        { label: "Plumbing Landing v2", url: `${FLEET}/sites/plumbing-staging/` }
       ]
     },
     electrical: {
@@ -218,8 +451,8 @@
         "Local Maps visibility built around surrounding towns 5 to 15 miles from your shop."
       ],
       links: [
-        { label: "Bitner Electric Demo", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/bitner-electric-demo/" },
-        { label: "Electrician Landing", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/electrician-landing/" }
+        { label: "Bitner Electric Demo", url: `${FLEET}/sites/bitner-electric-demo/` },
+        { label: "Electrician Landing", url: `${FLEET}/sites/electrician-landing/` }
       ]
     },
     landscaping: {
@@ -228,14 +461,14 @@
       title: "Landscaping & Outdoor Trades",
       desc: "Showcase hardscaping, patios, retaining walls, and recurring lawn maintenance with visual proof homeowners trust.",
       bullets: [
-        "Interactive scroll-cinema galleries that elevate high-ticket patio and design-build work.",
+        "Bilingual EN/ES hardscaping flagships and interactive scroll-cinema galleries.",
         "First-party lead routing with instant quote delivery and spam protection.",
         "Consistent Google Maps visibility for seasonal and year-round outdoor searches."
       ],
       links: [
-        { label: "JPB Concept Demo", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/landscaping-jpb-concept/" },
-        { label: "Coronado Scroll Cinema", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/coronado-landscaping-scroll/" },
-        { label: "Lucky's Lawn Care", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/luckys-lawn-care/" }
+        { label: "Coronado EN/ES", url: `${FLEET}/sites/coronado-landscaping-v2/` },
+        { label: "JPB Concept Demo", url: `${FLEET}/sites/landscaping-jpb-concept/` },
+        { label: "Lucky's Lawn Care", url: `${FLEET}/sites/luckys-lawn-care/` }
       ]
     },
     drywall: {
@@ -245,12 +478,13 @@
       desc: "Stand out immediately in a sea of outdated contractor pages with crisp, editorial craftsmanship presentation.",
       bullets: [
         "Clean visual storytelling built for level-5 finishes, ceiling repairs, and interior repaints.",
-        "Zero-clutter mobile experience designed for homeowners requesting fast estimates.",
+        "Interactive wall-restoration scroll cinema and video-rich painting flagships.",
         "Paired with Google Business Profile optimization to capture direct local searches."
       ],
       links: [
-        { label: "Level 5 Drywall Cinema", url: "https://limitless-lime-goshawk-85.hostingersite.com/sites/level5-drywall-repair-cinema/" },
-        { label: "Scroll Cinema Gallery", url: "https://limitless-lime-goshawk-85.hostingersite.com/scroll-cinema/" }
+        { label: "Level 5 Drywall Cinema", url: `${FLEET}/sites/level5-drywall-repair-cinema/` },
+        { label: "Signature Painting v2", url: `${FLEET}/sites/signature-painting-v2/` },
+        { label: "Wall Restoration Scroll", url: `${FLEET}/sites/level5-drywall-repair-scroll/` }
       ]
     }
   };
